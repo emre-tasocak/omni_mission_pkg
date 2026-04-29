@@ -1,0 +1,51 @@
+# =============================================================
+# omni_mission_pkg Parametre Dosyası
+# =============================================================
+
+/**:
+  ros__parameters:
+
+    # ---- Robot Geometrisi ----
+    wheel_radius: 0.05
+    wheel_base: 0.25
+    ticks_per_revolution: 750
+    gear_ratio: 1.0
+
+    # ---- RoboClaw (Gerçek Robot) ----
+    roboclaw_port_1: "/dev/ttyAMA0"
+    roboclaw_baudrate: 38400
+    roboclaw_address_1: 128
+    roboclaw_address_2: 129
+    roboclaw_pid_p: 50.0
+    roboclaw_pid_i: 2.0
+    roboclaw_pid_d: 0.0
+    roboclaw_pid_qpps: 7900
+
+    # ---- LiDAR ----
+    lidar_port: "/dev/ttyUSB0"
+    lidar_min_range: 0.30        # Bu mesafenin altını filtrele (tekerleri görmemek için)
+    lidar_max_range: 8.0
+    lidar_frame_id: "laser"
+    nearest_search_range: 15.0   # En yakın noktayı bu menzil içinde ara
+
+    # ---- Güvenlik / Görev Mesafeleri ----
+    mission_stop_distance: 0.50  # Hedefe 50cm kala dur (danger zone)
+    obstacle_safety_radius: 0.50 # Bu mesafede engelden kaç
+    obstacle_warning_radius: 1.20 # Bu mesafede kaçınmayı başlat
+
+    # ---- Yol Planlama (5. Derece Polinom) ----
+    max_linear_velocity: 0.30    # m/s
+    max_angular_velocity: 1.0    # rad/s
+    heading_gain: 2.0
+    goal_tolerance: 0.12         # Hedefe varış toleransı (m)
+    replan_clear_count: 10       # Engel geçtikten kaç adım sonra orijinal yola dön
+
+    # ---- Görev ----
+    scan_settle_time: 2.0        # LiDAR tarama bekleme süresi (sn)
+
+    # ---- TF Çerçeveleri ----
+    base_frame_id: "base_link"
+    odom_frame_id: "odom"
+
+    # ---- Kontrol Döngüsü ----
+    control_frequency: 20.0      # Hz
