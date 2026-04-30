@@ -7,7 +7,7 @@
 
     # ---- Robot Geometrisi ----
     wheel_radius: 0.05
-    wheel_base: 0.25
+    wheel_base: 0.27
     ticks_per_revolution: 750
     gear_ratio: 1.0
 

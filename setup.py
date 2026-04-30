@@ -28,6 +28,7 @@ setup(
             'lidar_analyzer    = omni_mission_pkg.lidar_analyzer:main',
             'quintic_planner   = omni_mission_pkg.quintic_planner:main',
             'mission_manager   = omni_mission_pkg.mission_manager:main',
+            'simple_mission    = omni_mission_pkg.simple_mission:main',
         ],
     },
 )
